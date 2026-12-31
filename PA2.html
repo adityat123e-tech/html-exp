@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore | Product Details</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #e1f5e9;
+            padding: 25px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            background-color: #e5f7ed;
+            border: 3px solid #183e83;
+            border-radius: 17px;
+            padding: 10px;
+        }
+
+        /* Header */
+
+        .header {
+            background-color: #123d86;
+            color: white;
+            padding: 17px 20px;
+            border-radius: 12px;
+            font-size: 27px;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+        }
+
+        /* Navigation */
+
+        .navbar {
+            background-color: #164a9b;
+            padding: 12px 20px;
+            margin-top: 8px;
+            display: flex;
+            gap: 25px;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        /* Product section */
+
+        .product {
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            gap: 35px;
+            padding: 45px 25px;
+            min-height: 390px;
+        }
+
+        /* Laptop design */
+
+        .laptop-area {
+            width: 48%;
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        .laptop-screen {
+            width: 320px;
+            height: 190px;
+            background-color: #0878e8;
+            border: 10px solid #303b53;
+            border-bottom: 12px solid #25344e;
+            border-radius: 9px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 3px 5px #8b9a9c;
+        }
+
+        .circle {
+            width: 145px;
+            height: 145px;
+            background-color: #08b6df;
+            border-radius: 50%;
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -15%);
+        }
+
+        .laptop-base {
+            width: 380px;
+            height: 25px;
+            background: linear-gradient(
+                to bottom,
+                #c4d4d3,
+                #9daead
+            );
+            clip-path: polygon(13% 0, 87% 0, 100% 100%, 0 100%);
+        }
+
+        /* Product information */
+
+        .product-info {
+            width: 48%;
+            color: #253d38;
+        }
+
+        .product-info h2 {
+            font-size: 27px;
+            margin-bottom: 12px;
+            color: #263e3a;
+        }
+
+        .subtitle {
+            font-size: 16px;
+            color: #7b9188;
+            margin-bottom: 23px;
+        }
+
+        .product-info h3 {
+            font-size: 19px;
+            margin-bottom: 12px;
+        }
+
+        .specifications {
+            padding-left: 22px;
+            line-height: 1.9;
+            font-size: 15px;
+            color: #667e74;
+        }
+
+        /* Price and buttons */
+
+        .bottom-section {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 22px;
+        }
+
+        .price {
+            font-size: 27px;
+            font-weight: bold;
+            color: #b83249;
+            margin-right: 10px;
+        }
+
+        button {
+            border: none;
+            padding: 12px 17px;
+            border-radius: 6px;
+            color: white;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .buy {
+            background-color: #0878db;
+        }
+
+        .cart {
+            background-color: #ed913e;
+        }
+
+        .buy:hover {
+            background-color: #075eb0;
+        }
+
+        .cart:hover {
+            background-color: #d87825;
+        }
+
+        /* Responsive design */
+
+        @media (max-width: 700px) {
+
+            body {
+                padding: 10px;
+            }
+
+            .header {
+                font-size: 21px;
+            }
+
+            .navbar {
+                gap: 15px;
+                flex-wrap: wrap;
+            }
+
+            .product {
+                flex-direction: column;
+                padding: 35px 10px;
+                gap: 35px;
+            }
+
+            .laptop-area,
+            .product-info {
+                width: 100%;
+            }
+
+            .laptop-screen {
+                width: 270px;
+                height: 165px;
+            }
+
+            .laptop-base {
+                width: 310px;
+            }
+
+            .product-info h2 {
+                font-size: 23px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header class="header">
+            TechStore &nbsp; | &nbsp; Product Details
+        </header>
+
+        <!-- Navigation -->
+        <nav class="navbar">
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">Offers</a>
+            <a href="#">Support</a>
+        </nav>
+
+        <!-- Product Details -->
+        <section class="product">
+
+            <!-- Laptop Image -->
+            <div class="laptop-area">
+
+                <div class="laptop-screen">
+                    <div class="circle"></div>
+                </div>
+
+                <div class="laptop-base"></div>
+
+            </div>
+
+            <!-- Product Information -->
+            <div class="product-info">
+
+                <h2>UltraBook Pro 14</h2>
+
+                <p class="subtitle">
+                    Lightweight performance laptop
+                </p>
+
+                <h3>Specifications</h3>
+
+                <ul class="specifications">
+                    <li>16 GB RAM | 512 GB SSD</li>
+                    <li>14-inch Full HD display</li>
+                    <li>Long battery life</li>
+                    <li>1-year manufacturer warranty</li>
+                </ul>
+
+                <!-- Price and Buttons -->
+                <div class="bottom-section">
+
+                    <span class="price">₹84,900</span>
+
+                    <button class="buy">
+                        Buy Now
+                    </button>
+
+                    <button class="cart">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </div>
+
+</body>
+</html>
